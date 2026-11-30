@@ -80,3 +80,4 @@ On a dark episode (04 only) the watermark text and episode label switch to paper
 | 02/10 | Why your logo looks cheap: letter spacing | `films/wordmark-spacing-ep02/` · voice: owner's ElevenLabs take |
 | 03/10 | Your eyes lie: 3 optical corrections | `films/optical-corrections-ep03/` · voice: owner's ElevenLabs take · higher-energy motion + SFX (trial, owner's request) |
 | 04/10 | Why your logo looks fatter on black | `films/reverse-logo-ep04/` · voice: owner's ElevenLabs take · format: dark mode, top captions, slider wipes, 100 BPM |
+| 05/10 | The hidden grid behind great logos | `films/construction-grid-ep05/` · voice: owner's ElevenLabs take · format: drafting table (compass, ruler, eraser, paper rotation), 90 BPM felt piano |
