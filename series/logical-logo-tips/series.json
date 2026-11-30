@@ -12,12 +12,20 @@
   }
  ],
  "voice": {
-  "engine": "edge-tts",
-  "voice_id": "en-IN-PrabhatNeural",
-  "rate": "+8%",
-  "pitch": "+0Hz",
-  "max_pause_s": 0.32,
-  "note": "LOCKED series voice. Never substitute or re-cast. Synthesize with tools/edge_tts_ca.py, then tools/tighten.py."
+  "engine": "elevenlabs",
+  "voice_name": "Viraj - Rich and Soft",
+  "voice_id": "P1bg08DkjqiVEzOn76yG",
+  "model_id": "eleven_multilingual_v2",
+  "seed": 4242,
+  "voice_settings": {
+   "stability": 0.42,
+   "similarity_boost": 0.8,
+   "style": 0.35,
+   "use_speaker_boost": true,
+   "speed": 1.1
+  },
+  "max_pause_s": 0.25,
+  "note": "LOCKED series voice. Never substitute or re-cast. Synthesize with tools/tts_eleven.py (key injected by the proxy for api.elevenlabs.io), then tools/tighten.py."
  },
  "watermark": {
   "position": "top-centre",
