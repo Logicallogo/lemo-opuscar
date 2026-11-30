@@ -23,6 +23,26 @@ Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/l
 
 Licence: the owner is responsible for their ElevenLabs plan covering commercial use.
 
+## Identity fixed, every episode different (owner's rule, from episode 04)
+
+**Never changes:** palette (paper #F5F4F0 / ink #151515 / cobalt #365CF5), the three fonts, the watermark, the `LOGO DESIGN TIPS · NN/10` label,
+the locked voice, the outro card, safe areas, premium-minimal tone.
+**Must change every episode** (never repeat the previous episode's choice): format/story structure, layout, scene transitions,
+camera grammar, music feel (tempo, instruments), SFX palette, signature move. Episodes 01–03 used "three steps + header slam + counter" —
+retire that format until the owner asks for it again.
+
+| Ep | Topic | Format | Signature move | Music |
+|---|---|---|---|---|
+| 04 | Reversed logos (irradiation) | Dark mode: ink ground, light/dark slider split-screen | slider wipes between positive and reverse | 100 BPM, deep pulses, airy pads |
+| 05 | Construction grids | Drafting table: compass arcs and guides draw live | logo snaps out of intersecting circles | minimal, metronome |
+| 06 | Logo myths | Quiz: myth vs fact, A/B, countdown | 3-2-1 countdown → reveal stamp | upbeat game-show |
+| 07 | Ink traps / tiny sizes | One continuous zoom, no cuts | endless zoom into one notch | single rising drone |
+| 08 | The 5 logo types | Swipe cards | cards fly off left/right | bouncy, quick |
+| 09 | Redesign case study | Timeline of 5 decisions | scrubber through versions | story arc to a drop |
+| 10 | Finale: the checklist | Montage recap of all episodes | rapid-fire 10 ticks | big finale beat |
+
+On a dark episode the watermark text and episode label switch to paper colour (brand.js `brandLayer(ctx, W, { theme: 'dark' })`).
+
 ## Branding
 
 - **Watermark**, whole film, frame 0 to the last frame: Instagram multicolour glyph + `@logical_logo_`, top centre at y = 318

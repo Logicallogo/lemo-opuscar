@@ -24,14 +24,14 @@ export function igIcon(ctx, x, y, s) {
 }
 
 // Watermark: icon + handle, top centre, constant through the whole film (no animation), inside the 1080×1920 safe area
-export function brandLayer(ctx, W) {
+export function brandLayer(ctx, W, opts = {}) {
   const wm = SERIES.watermark, cy = wm.center_y, s = 38;
   ctx.save();
   ctx.globalAlpha = wm.opacity;
   ctx.font = '600 27px "Inter"'; ctx.letterSpacing = '-0.3px';
   const tw = ctx.measureText(wm.text).width, gap = 11, total = s + gap + tw, x0 = Math.round(W / 2 - total / 2);
   igIcon(ctx, x0, cy - s / 2, s);
-  ctx.fillStyle = '#151515'; ctx.textBaseline = 'middle'; ctx.fillText(wm.text, x0 + s + gap, cy + 1);
+  ctx.fillStyle = opts.theme === 'dark' ? '#F5F4F0' : '#151515'; ctx.textBaseline = 'middle'; ctx.fillText(wm.text, x0 + s + gap, cy + 1);
   ctx.restore();
 }
 
