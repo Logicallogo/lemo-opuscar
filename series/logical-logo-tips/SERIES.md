@@ -52,3 +52,4 @@ Licence: the owner is responsible for their ElevenLabs plan covering commercial 
 |---|---|---|
 | 01/10 | Does your logo survive 16 pixels? | `films/logo-scale-reel/` · voice: owner's ElevenLabs take |
 | 02/10 | Why your logo looks cheap: letter spacing | `films/wordmark-spacing-ep02/` · voice: owner's ElevenLabs take |
+| 03/10 | Your eyes lie: 3 optical corrections | `films/optical-corrections-ep03/` · voice: owner's ElevenLabs take · higher-energy motion + SFX (trial, owner's request) |
