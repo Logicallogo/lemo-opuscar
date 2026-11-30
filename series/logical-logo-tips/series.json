@@ -15,12 +15,12 @@
   "engine": "edge-tts (Microsoft neural, online)",
   "voice_name": "Prabhat (Indian English, male)",
   "voice_id": "en-IN-PrabhatNeural",
-  "rate": "+12%",
+  "rate": "+22%",
   "pitch": "-2Hz",
-  "max_pause_s": 0.28,
+  "max_pause_s": 0.2,
   "processing": "hp 90 Hz \u00b7 warmth +0.2\u00d7bp(150\u2013350 Hz) \u00b7 presence +0.35\u00d7bp(2.5\u20135 kHz) \u00b7 compress thr .2 ratio 3.5",
   "character": "male, Indian English, ~35, rich, confident, natural",
-  "note": "LOCKED series voice. Never substitute or re-cast. Synthesize with tools/edge_tts_ca.py (lines carry voice/rate/pitch), then tools/tighten.py <raw> <voices> 0.28."
+  "note": "LOCKED series voice. Never substitute or re-cast. Synthesize with tools/edge_tts_ca.py (lines carry voice/rate/pitch), then tools/tighten.py <raw> <voices> 0.20."
  },
  "watermark": {
   "position": "top-centre",

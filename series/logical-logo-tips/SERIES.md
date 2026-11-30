@@ -6,9 +6,9 @@ Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/l
 ## Voice (LOCKED — never re-cast, never pick another voice)
 
 - Engine: Microsoft neural TTS via edge-tts (online). Voice ID **`en-IN-PrabhatNeural`** — male, Indian English, ~35, rich, confident, natural.
-- Per line: `"voice": "en-IN-PrabhatNeural", "rate": "+12%", "pitch": "-2Hz"`. A line may go to `+14%` only to fix a mispronunciation.
+- Per line: `"voice": "en-IN-PrabhatNeural", "rate": "+22%", "pitch": "-2Hz"`. (Raised from +12% after review: the client wants a brisk, energetic read.)
 - Synthesis: `python series/logical-logo-tips/tools/edge_tts_ca.py lines.json voices_raw` (adds the sandbox proxy CA; TLS verification stays on),
-  then `python series/logical-logo-tips/tools/tighten.py voices_raw voices 0.28` (pauses longer than 0.28 s shortened; speech untouched).
+  then `python series/logical-logo-tips/tools/tighten.py voices_raw voices 0.20` (pauses longer than 0.20 s shortened; speech untouched).
 - Check: `core/tts/asr_check.py lines.json voices` must exit 0. If base.en mishears an accented word, confirm with `--model small.en`
   and only then put base.en's hearing in the line's `asr` field (episode 01: "Fail" → "Fill").
 - Voice chain in the mix: hp 90 Hz · +0.2×bp(150–350 Hz) warmth · +0.35×bp(2.5–5 kHz) presence · compress thr .2 ratio 3.5.
