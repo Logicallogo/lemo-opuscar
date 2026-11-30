@@ -45,6 +45,7 @@ retire that format until the owner asks for it again.
 **Owner preferences after episode 04 (apply to every next episode):**
 - **Background is always off-white paper (#F5F4F0)**, as in episodes 01–03. No more dark-mode episodes; vary format, layout, motion and sound instead.
 - **SFX soft and few:** foley under the voice by ≥ 12 dB RMS (`fx` gain ≈ 0.5); no hums, buzzes or harsh high clicks; no fast click rolls; low-pass bright effects.
+- **Demo logos must look professional and original:** never a single letter or shape that evokes a famous brand (episode 05's first cut used a "G" that read as Google's and looked amateur; it was replaced by an original four-petal aperture mark). Prefer abstract geometric marks or fictional wordmarks; check the silhouette against well-known logos before animating.
 - **A clear pause before the outro voice:** gap before the last line ≥ 1.3 s (`GAP['l10']`), so the lesson lands before "Follow logical logo…".
 
 On a dark episode (04 only) the watermark text and episode label switch to paper colour (brand.js `brandLayer(ctx, W, { theme: 'dark' })`).
