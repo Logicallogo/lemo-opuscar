@@ -35,14 +35,19 @@ retire that format until the owner asks for it again.
 | Ep | Topic | Format | Signature move | Music |
 |---|---|---|---|---|
 | 04 | Reversed logos (irradiation) | Dark mode: ink ground, light/dark slider split-screen | slider wipes between positive and reverse | 100 BPM, deep pulses, airy pads |
-| 05 | Construction grids | Drafting table: compass arcs and guides draw live | logo snaps out of intersecting circles | minimal, metronome |
+| 05 | Construction grids | Drafting table on off-white: compass arcs and guides draw live | logo snaps out of intersecting circles | 90 BPM, felt-piano notes + soft metronome |
 | 06 | Logo myths | Quiz: myth vs fact, A/B, countdown | 3-2-1 countdown → reveal stamp | upbeat game-show |
 | 07 | Ink traps / tiny sizes | One continuous zoom, no cuts | endless zoom into one notch | single rising drone |
 | 08 | The 5 logo types | Swipe cards | cards fly off left/right | bouncy, quick |
 | 09 | Redesign case study | Timeline of 5 decisions | scrubber through versions | story arc to a drop |
 | 10 | Finale: the checklist | Montage recap of all episodes | rapid-fire 10 ticks | big finale beat |
 
-On a dark episode the watermark text and episode label switch to paper colour (brand.js `brandLayer(ctx, W, { theme: 'dark' })`).
+**Owner preferences after episode 04 (apply to every next episode):**
+- **Background is always off-white paper (#F5F4F0)**, as in episodes 01–03. No more dark-mode episodes; vary format, layout, motion and sound instead.
+- **SFX soft and few:** foley under the voice by ≥ 12 dB RMS (`fx` gain ≈ 0.5); no hums, buzzes or harsh high clicks; no fast click rolls; low-pass bright effects.
+- **A clear pause before the outro voice:** gap before the last line ≥ 1.3 s (`GAP['l10']`), so the lesson lands before "Follow logical logo…".
+
+On a dark episode (04 only) the watermark text and episode label switch to paper colour (brand.js `brandLayer(ctx, W, { theme: 'dark' })`).
 
 ## Branding
 
