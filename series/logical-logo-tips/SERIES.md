@@ -17,6 +17,7 @@ Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/l
 5. In `mix.py`: `VOICE_EQ = False` (the take is already produced; compression only).
 6. Check the final mix by transcribing short clips around each line; a whole-film transcription can mis-guess the first word after the pre-payoff near-silence (episode 02: "Even").
 7. Never put a sound effect on the first word after the near-silence; the band returns one beat after that word.
+8. Keep transition sounds soft when the next line opens on a plosive (P, B, T, K): episode 04's "Pro" was masked by a wipe swoosh and a kick. Start kits one beat after a line's first word.
 
 **Workflow B — API (only if the owner's plan allows library voices via the API):** `python series/logical-logo-tips/tools/tts_eleven.py lines.json voices_raw`
 (the key is injected by the session proxy for `api.elevenlabs.io`; never write it to a file), then steps 4–5.
@@ -73,3 +74,4 @@ On a dark episode the watermark text and episode label switch to paper colour (b
 | 01/10 | Does your logo survive 16 pixels? | `films/logo-scale-reel/` · voice: owner's ElevenLabs take |
 | 02/10 | Why your logo looks cheap: letter spacing | `films/wordmark-spacing-ep02/` · voice: owner's ElevenLabs take |
 | 03/10 | Your eyes lie: 3 optical corrections | `films/optical-corrections-ep03/` · voice: owner's ElevenLabs take · higher-energy motion + SFX (trial, owner's request) |
+| 04/10 | Why your logo looks fatter on black | `films/reverse-logo-ep04/` · voice: owner's ElevenLabs take · format: dark mode, top captions, slider wipes, 100 BPM |
