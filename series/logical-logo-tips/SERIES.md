@@ -1,24 +1,25 @@
-# Logo Design Tips — @logical_logo_ (10-part Reel series)
+# @logical_logo_ — production defaults (Logo Design Tips series, Reels and YouTube)
 
 Locked production defaults. Every episode uses all of them unchanged unless the account owner asks otherwise.
 Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/logo-scale-reel/` (local, git-ignored).
 
-## Voice (LOCKED — never re-cast, never pick another voice)
+## Voice (LOCKED for every @logical_logo_ Reel and YouTube video — never re-cast)
 
-- Engine: Microsoft neural TTS via edge-tts (online). Voice ID **`en-IN-PrabhatNeural`** — male, Indian English, ~35, rich, confident, natural.
-- Per line: `"voice": "en-IN-PrabhatNeural", "rate": "+22%", "pitch": "-2Hz"`. (Raised from +12% after review: the client wants a brisk, energetic read.)
-- Synthesis: `python series/logical-logo-tips/tools/edge_tts_ca.py lines.json voices_raw` (adds the sandbox proxy CA; TLS verification stays on),
-  then `python series/logical-logo-tips/tools/tighten.py voices_raw voices 0.20` (pauses longer than 0.20 s shortened; speech untouched).
-- Check: `core/tts/asr_check.py lines.json voices` must exit 0. If base.en mishears an accented word, confirm with `--model small.en`
-  and only then put base.en's hearing in the line's `asr` field (episode 01: "Fail" → "Fill").
-- Voice chain in the mix: hp 90 Hz · +0.2×bp(150–350 Hz) warmth · +0.35×bp(2.5–5 kHz) presence · compress thr .2 ratio 3.5.
+- **ElevenLabs · "Viraj – Confident and Natural" · voice ID `fPIfC3elMLbN9tNwMXkw`** (male, Indian English, warm, clear, confident).
+- Settings: stability 50 %, similarity 75 %, speed ≈ 1.1 (brisk: a Reel must stay ≤ 45 s). Reference take: [`voice/reference_ep01_take.mp3`](voice/reference_ep01_take.mp3) — match its tone and pace.
+- Applies to Instagram Reels, YouTube Shorts and YouTube long-form. Never substitute a TTS voice (the Microsoft `en-IN-PrabhatNeural` drafts are retired) without the owner's explicit OK; if no take exists, ask the owner for one.
 
-### Alternative: the owner's own take (used for episode 01's final cut)
+**Workflow A — owner's take (default; works on the ElevenLabs free website):**
+1. Give the owner the exact script as one block (numbers spelled out, "logical logo" in words, nothing added before or after) and the settings above.
+2. Owner uploads one MP3. Transcribe with faster-whisper `small.en` (`word_timestamps=True`) to `words.json`.
+3. `python series/logical-logo-tips/tools/split_take.py take.wav words.json lines.json voices_raw` — fails if the take doesn't read the script word for word: name the line and ask for a new take, never guess.
+4. `tools/tighten.py voices_raw voices 0.22`, then `core/tts/asr_check.py lines.json voices` must exit 0 (if base.en mishears a word, confirm with `--model small.en`, then put base.en's hearing in the line's `asr` field).
+5. In `mix.py`: `VOICE_EQ = False` (the take is already produced; compression only).
 
-When the owner uploads one narration take (e.g. from the ElevenLabs website), it must read the episode script word for word.
-Transcribe it with faster-whisper `small.en` (`word_timestamps=True`) to `words.json`, then
-`python series/logical-logo-tips/tools/split_take.py take.wav words.json lines.json voices_raw` (fails if the word count differs: ask for a new take),
-`tools/tighten.py voices_raw voices 0.22`, and `asr_check.py`. In `mix.py` set `VOICE_EQ = False` (the take is already produced; compression only).
+**Workflow B — API (only if the owner's plan allows library voices via the API):** `python series/logical-logo-tips/tools/tts_eleven.py lines.json voices_raw`
+(the key is injected by the session proxy for `api.elevenlabs.io`; never write it to a file), then steps 4–5.
+
+Licence: the owner is responsible for their ElevenLabs plan covering commercial use.
 
 ## Branding
 

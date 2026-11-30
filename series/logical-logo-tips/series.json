@@ -12,15 +12,38 @@
   }
  ],
  "voice": {
-  "engine": "edge-tts (Microsoft neural, online)",
-  "voice_name": "Prabhat (Indian English, male)",
-  "voice_id": "en-IN-PrabhatNeural",
-  "rate": "+22%",
-  "pitch": "-2Hz",
-  "max_pause_s": 0.2,
-  "processing": "hp 90 Hz \u00b7 warmth +0.2\u00d7bp(150\u2013350 Hz) \u00b7 presence +0.35\u00d7bp(2.5\u20135 kHz) \u00b7 compress thr .2 ratio 3.5",
-  "character": "male, Indian English, ~35, rich, confident, natural",
-  "note": "LOCKED series voice. Never substitute or re-cast. Synthesize with tools/edge_tts_ca.py (lines carry voice/rate/pitch), then tools/tighten.py <raw> <voices> 0.20."
+  "engine": "elevenlabs",
+  "voice_name": "Viraj - Confident and Natural",
+  "voice_id": "fPIfC3elMLbN9tNwMXkw",
+  "character": "male, Indian English, young adult, warm, clear, confident",
+  "settings_used_ep01": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "speed": "~1.1",
+   "source": "owner's ElevenLabs website take (earlier file named \u2026_pvc_s50_sim75_v4)"
+  },
+  "model_id": "eleven_multilingual_v2",
+  "seed": 4242,
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "style": 0.0,
+   "use_speaker_boost": true,
+   "speed": 1.1
+  },
+  "reference_audio": "voice/reference_ep01_take.mp3",
+  "workflow": "owner_take",
+  "workflows": {
+   "owner_take": "Owner generates the exact script on elevenlabs.io with this voice and settings, uploads one MP3; split with tools/split_take.py, tighten 0.22, asr_check; mix.py VOICE_EQ = False.",
+   "api": "Only if the owner's ElevenLabs plan allows library voices via API: tools/tts_eleven.py (key injected by the proxy for api.elevenlabs.io), then tighten 0.22."
+  },
+  "applies_to": [
+   "Instagram Reels",
+   "YouTube Shorts",
+   "YouTube long-form videos"
+  ],
+  "max_pause_s": 0.22,
+  "note": "LOCKED channel voice for every @logical_logo_ Reel and YouTube video. Never substitute, re-cast or fall back to a TTS voice without the owner's explicit OK. If no take is available, ask the owner for one."
  },
  "watermark": {
   "position": "top-centre",
@@ -54,5 +77,12 @@
   "fx_gain": 0.55,
   "loudness_lufs": -14,
   "word_ticks": false
- }
+ },
+ "retired_voices": [
+  {
+   "voice_id": "en-IN-PrabhatNeural",
+   "engine": "edge-tts",
+   "note": "used in drafts of episode 01; owner chose ElevenLabs instead"
+  }
+ ]
 }
