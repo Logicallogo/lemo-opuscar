@@ -15,6 +15,8 @@ Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/l
 3. `python series/logical-logo-tips/tools/split_take.py take.wav words.json lines.json voices_raw` — fails if the take doesn't read the script word for word: name the line and ask for a new take, never guess.
 4. `tools/tighten.py voices_raw voices 0.22`, then `core/tts/asr_check.py lines.json voices` must exit 0 (if base.en mishears a word, confirm with `--model small.en`, then put base.en's hearing in the line's `asr` field).
 5. In `mix.py`: `VOICE_EQ = False` (the take is already produced; compression only).
+6. Check the final mix by transcribing short clips around each line; a whole-film transcription can mis-guess the first word after the pre-payoff near-silence (episode 02: "Even").
+7. Never put a sound effect on the first word after the near-silence; the band returns one beat after that word.
 
 **Workflow B — API (only if the owner's plan allows library voices via the API):** `python series/logical-logo-tips/tools/tts_eleven.py lines.json voices_raw`
 (the key is injected by the session proxy for `api.elevenlabs.io`; never write it to a file), then steps 4–5.
@@ -49,3 +51,4 @@ Licence: the owner is responsible for their ElevenLabs plan covering commercial 
 | # | Title | Film folder |
 |---|---|---|
 | 01/10 | Does your logo survive 16 pixels? | `films/logo-scale-reel/` · voice: owner's ElevenLabs take |
+| 02/10 | Why your logo looks cheap: letter spacing | `films/wordmark-spacing-ep02/` · voice: owner's ElevenLabs take |
