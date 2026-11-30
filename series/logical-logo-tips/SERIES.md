@@ -13,6 +13,13 @@ Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/l
   and only then put base.en's hearing in the line's `asr` field (episode 01: "Fail" → "Fill").
 - Voice chain in the mix: hp 90 Hz · +0.2×bp(150–350 Hz) warmth · +0.35×bp(2.5–5 kHz) presence · compress thr .2 ratio 3.5.
 
+### Alternative: the owner's own take (used for episode 01's final cut)
+
+When the owner uploads one narration take (e.g. from the ElevenLabs website), it must read the episode script word for word.
+Transcribe it with faster-whisper `small.en` (`word_timestamps=True`) to `words.json`, then
+`python series/logical-logo-tips/tools/split_take.py take.wav words.json lines.json voices_raw` (fails if the word count differs: ask for a new take),
+`tools/tighten.py voices_raw voices 0.22`, and `asr_check.py`. In `mix.py` set `VOICE_EQ = False` (the take is already produced; compression only).
+
 ## Branding
 
 - **Watermark**, whole film, frame 0 to the last frame: Instagram multicolour glyph + `@logical_logo_`, top centre at y = 318
@@ -40,4 +47,4 @@ Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/l
 
 | # | Title | Film folder |
 |---|---|---|
-| 01/10 | Does your logo survive 16 pixels? | `films/logo-scale-reel/` |
+| 01/10 | Does your logo survive 16 pixels? | `films/logo-scale-reel/` · voice: owner's ElevenLabs take |
