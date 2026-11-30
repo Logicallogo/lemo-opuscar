@@ -13,8 +13,8 @@
  ],
  "voice": {
   "engine": "elevenlabs",
-  "voice_name": "Viraj - Rich and Soft",
-  "voice_id": "P1bg08DkjqiVEzOn76yG",
+  "voice_name": "Viraj - Confident and Natural",
+  "voice_id": "fPIfC3elMLbN9tNwMXkw",
   "model_id": "eleven_multilingual_v2",
   "seed": 4242,
   "voice_settings": {
