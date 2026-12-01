@@ -36,7 +36,7 @@ retire that format until the owner asks for it again.
 |---|---|---|---|---|
 | 04 | Reversed logos (irradiation) | Dark mode: ink ground, light/dark slider split-screen | slider wipes between positive and reverse | 100 BPM, deep pulses, airy pads |
 | 05 | Construction grids | Drafting table on off-white: compass arcs and guides draw live | logo snaps out of intersecting circles | 90 BPM, felt-piano notes + soft metronome |
-| 06 | Logo myths | Quiz: myth vs fact, A/B, countdown | 3-2-1 countdown → reveal stamp | upbeat game-show |
+| 06 | Which logo is better? (colour count, typefaces, literal vs suggestive) | Pause-and-guess quiz: A vs B, 3-2-1 countdown, reveal | countdown → answer stamp, 3 rounds; seamless loop | upbeat game-show |
 | 07 | Ink traps / tiny sizes | One continuous zoom, no cuts | endless zoom into one notch | single rising drone |
 | 08 | The 5 logo types | Swipe cards | cards fly off left/right | bouncy, quick |
 | 09 | Redesign case study | Timeline of 5 decisions | scrubber through versions | story arc to a drop |
@@ -46,6 +46,7 @@ retire that format until the owner asks for it again.
 - **Background is always off-white paper (#F5F4F0)**, as in episodes 01–03. No more dark-mode episodes; vary format, layout, motion and sound instead.
 - **SFX soft and few:** foley under the voice by ≥ 12 dB RMS (`fx` gain ≈ 0.5); no hums, buzzes or harsh high clicks; no fast click rolls; low-pass bright effects.
 - **Demo logos must look professional and original:** never a single letter or shape that evokes a famous brand (episode 05's first cut used a "G" that read as Google's and looked amateur; it was replaced by an original four-petal aperture mark). Prefer abstract geometric marks or fictional wordmarks; check the silhouette against well-known logos before animating.
+- **From episode 06, every episode ends with:** (1) a **savable summary card** — the episode's 3 rules on one clean frame, "SAVE THIS", held ≥ 2 s, voiced "Save these three rules."; (2) a **dopamine loop** — anticipation → reward beats inside the episode (question, short countdown, satisfying reveal) and a **seamless replay**: the last frames transition back into the exact opening frame so the Reel loops without a visible cut.
 - **A clear pause before the outro voice:** gap before the last line ≥ 1.3 s (`GAP['l10']`), so the lesson lands before "Follow logical logo…".
 
 On a dark episode (04 only) the watermark text and episode label switch to paper colour (brand.js `brandLayer(ctx, W, { theme: 'dark' })`).
