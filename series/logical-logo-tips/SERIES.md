@@ -51,6 +51,10 @@ retire that format until the owner asks for it again.
 
 On a dark episode (04 only) the watermark text and episode label switch to paper colour (brand.js `brandLayer(ctx, W, { theme: 'dark' })`).
 
+### Hinglish versions (owner's Option B)
+Voice in Hinglish (owner records the Devanagari+English script on ElevenLabs); on-screen captions are the same words in Roman letters, word-synced; design terms stay English.
+Split by first-word anchors in a multilingual Whisper (`small`, language `hi`) transcript; time captions one-to-one from per-line Whisper words. Check the final mix per line **without** an `initial_prompt` (a prompt makes Whisper echo the script).
+
 ## Branding
 
 - **Watermark**, whole film, frame 0 to the last frame: Instagram multicolour glyph + `@logical_logo_`, top centre at y = 318
@@ -81,5 +85,6 @@ On a dark episode (04 only) the watermark text and episode label switch to paper
 | 01/10 | Does your logo survive 16 pixels? | `films/logo-scale-reel/` · voice: owner's ElevenLabs take |
 | 02/10 | Why your logo looks cheap: letter spacing | `films/wordmark-spacing-ep02/` · voice: owner's ElevenLabs take |
 | 03/10 | Your eyes lie: 3 optical corrections | `films/optical-corrections-ep03/` · voice: owner's ElevenLabs take · higher-energy motion + SFX (trial, owner's request) |
+| 03/10 (Hinglish) | Your eyes lie — Hinglish version | `films/optical-corrections-ep03-hinglish/` · voice: owner's take, Viraj – Rich and Soft, Hinglish · Roman-script word-synced captions · seamless dopamine loop (first frame = last frame) |
 | 04/10 | Why your logo looks fatter on black | `films/reverse-logo-ep04/` · voice: owner's ElevenLabs take · format: dark mode, top captions, slider wipes, 100 BPM |
 | 05/10 | The hidden grid behind great logos | `films/construction-grid-ep05/` · voice: owner's ElevenLabs take · format: drafting table (compass, ruler, eraser, paper rotation), 90 BPM felt piano |
