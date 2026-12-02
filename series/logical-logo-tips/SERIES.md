@@ -53,6 +53,7 @@ On a dark episode (04 only) the watermark text and episode label switch to paper
 
 ### Hinglish versions (owner's Option B)
 Voice in Hinglish (owner records the Devanagari+English script on ElevenLabs); on-screen captions are the same words in Roman letters, word-synced; design terms stay English.
+Hinglish outro line (all Hinglish versions): *Ise save karo, aur aise aur logo tips ke liye logical logo ko follow karo.* — write each line as natural Hinglish, never a word-for-word translation of the English script. Because "save" is spoken first, the handle leads the outro card.
 Split by first-word anchors in a multilingual Whisper (`small`, language `hi`) transcript; time captions one-to-one from per-line Whisper words. Check the final mix per line **without** an `initial_prompt` (a prompt makes Whisper echo the script).
 
 ## Branding
@@ -87,4 +88,5 @@ Split by first-word anchors in a multilingual Whisper (`small`, language `hi`) t
 | 03/10 | Your eyes lie: 3 optical corrections | `films/optical-corrections-ep03/` · voice: owner's ElevenLabs take · higher-energy motion + SFX (trial, owner's request) |
 | 03/10 (Hinglish) | Your eyes lie — Hinglish version | `films/optical-corrections-ep03-hinglish/` · voice: owner's take, Viraj – Rich and Soft, Hinglish · Roman-script word-synced captions · seamless dopamine loop (first frame = last frame) |
 | 04/10 | Why your logo looks fatter on black | `films/reverse-logo-ep04/` · voice: owner's ElevenLabs take · format: dark mode, top captions, slider wipes, 100 BPM |
+| 04/10 (Hinglish) | Why your logo looks fatter on black — Hinglish version | `films/reverse-logo-ep04-hinglish/` · voice: owner's take, Viraj – Rich and Soft, Hinglish · Roman word-synced captions · seamless loop · off-white cover |
 | 05/10 | The hidden grid behind great logos | `films/construction-grid-ep05/` · voice: owner's ElevenLabs take · format: drafting table (compass, ruler, eraser, paper rotation), 90 BPM felt piano |
