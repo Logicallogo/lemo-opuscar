@@ -36,9 +36,10 @@
   },
   {
    "episode": 6,
-   "title": "Which logo is better? Pause and guess",
-   "film": "pause-and-guess-ep06",
-   "date": "2026-12-01"
+   "title": "Client Feedback Decoder (Hinglish)",
+   "film": "client-decoder",
+   "date": "2026-12-01",
+   "note": "replaced the pause-and-guess quiz scripts (owner set them aside)"
   }
  ],
  "voice": {
@@ -50,7 +51,7 @@
    "stability": 0.5,
    "similarity_boost": 0.75,
    "speed": "~1.1",
-   "source": "owner's ElevenLabs website take (earlier file named \u2026_pvc_s50_sim75_v4)"
+   "source": "owner's ElevenLabs website take (earlier file named …_pvc_s50_sim75_v4)"
   },
   "model_id": "eleven_multilingual_v2",
   "seed": 4242,
@@ -83,7 +84,7 @@
   "text": "@logical_logo_"
  },
  "episode_label": {
-  "format": "LOGO DESIGN TIPS \u00b7 {ep:02d}/{total:02d}",
+  "format": "LOGO DESIGN TIPS · {ep:02d}/{total:02d}",
   "position": "bottom-left chrome slot"
  },
  "frame": {

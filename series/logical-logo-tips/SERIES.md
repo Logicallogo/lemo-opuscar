@@ -17,7 +17,8 @@ Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/l
 5. In `mix.py`: `VOICE_EQ = False` (the take is already produced; compression only).
 6. Check the final mix by transcribing short clips around each line; a whole-film transcription can mis-guess the first word after the pre-payoff near-silence (episode 02: "Even").
 7. Never put a sound effect on the first word after the near-silence; the band returns one beat after that word.
-8. Keep transition sounds soft when the next line opens on a plosive (P, B, T, K): episode 04's "Pro" was masked by a wipe swoosh and a kick. Start kits one beat after a line's first word.
+8. Never put a UI sound (message pop, ding) on a spoken word: land it 0.25 s before the line (episode 06: a bubble pop masked "pop").
+9. Keep transition sounds soft when the next line opens on a plosive (P, B, T, K): episode 04's "Pro" was masked by a wipe swoosh and a kick. Start kits one beat after a line's first word.
 
 **Workflow B — API (only if the owner's plan allows library voices via the API):** `python series/logical-logo-tips/tools/tts_eleven.py lines.json voices_raw`
 (the key is injected by the session proxy for `api.elevenlabs.io`; never write it to a file), then steps 4–5.
@@ -96,3 +97,4 @@ Write every new Reel script with `/ig-reel` (3 hooks from `hooks.json` scored by
 | 04/10 (Hinglish) | Why your logo looks fatter on black — Hinglish version | `films/reverse-logo-ep04-hinglish/` · voice: owner's take, Viraj – Rich and Soft, Hinglish · Roman word-synced captions · seamless loop · **off-white page (owner: same background as ep 03)** · English cover |
 | 05/10 | The hidden grid behind great logos | `films/construction-grid-ep05/` · voice: owner's ElevenLabs take · format: drafting table (compass, ruler, eraser, paper rotation), 90 BPM felt piano |
 | 05/10 (Hinglish) | The hidden grid — Hinglish version | `films/construction-grid-ep05-hinglish/` · voice: owner's take, Viraj – Rich and Soft · Roman word-synced captions · seamless loop (opens and closes on the finished mark) · no constant paper drift · English cover |
+| 06/10 | Client Feedback Decoder (Hinglish) | `films/client-decoder/` · owner's take, Viraj – Rich and Soft · format: chat bubbles → decoded pill → CLIENT SEES / THE FIX cards with 5 fictional brands · SAVE THIS decoder card + share card · seamless loop · English cover |
