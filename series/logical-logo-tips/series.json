@@ -2,7 +2,7 @@
  "series": "Logo Design Tips",
  "account": "@logical_logo_",
  "episodes_total": 10,
- "next_episode": 7,
+ "next_episode": 8,
  "episodes": [
   {
    "episode": 1,
@@ -40,6 +40,12 @@
    "film": "client-decoder",
    "date": "2026-12-01",
    "note": "replaced the pause-and-guess quiz scripts (owner set them aside)"
+  },
+  {
+   "episode": 7,
+   "title": "Which Concept Looks Premium? Restraint (Hinglish)",
+   "film": "premium-game-ep07-hinglish",
+   "date": "2026-12-03"
   }
  ],
  "voice": {
@@ -51,7 +57,7 @@
    "stability": 0.5,
    "similarity_boost": 0.75,
    "speed": "~1.1",
-   "source": "owner's ElevenLabs website take (earlier file named …_pvc_s50_sim75_v4)"
+   "source": "owner's ElevenLabs website take (earlier file named \u2026_pvc_s50_sim75_v4)"
   },
   "model_id": "eleven_multilingual_v2",
   "seed": 4242,
@@ -84,7 +90,7 @@
   "text": "@logical_logo_"
  },
  "episode_label": {
-  "format": "LOGO DESIGN TIPS · {ep:02d}/{total:02d}",
+  "format": "LOGO DESIGN TIPS \u00b7 {ep:02d}/{total:02d}",
   "position": "bottom-left chrome slot"
  },
  "frame": {
