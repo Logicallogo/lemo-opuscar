@@ -2,7 +2,7 @@
  "series": "Logo Design Tips",
  "account": "@logical_logo_",
  "episodes_total": 10,
- "next_episode": 8,
+ "next_episode": 9,
  "episodes": [
   {
    "episode": 1,
@@ -46,6 +46,12 @@
    "title": "Which Concept Looks Premium? Restraint (Hinglish)",
    "film": "premium-game-ep07-hinglish",
    "date": "2026-12-03"
+  },
+  {
+   "episode": 8,
+   "title": "Your font speaks first: 3 brand moods (Hinglish)",
+   "film": "two-fonts-ep08-hinglish",
+   "date": "2026-12-04"
   }
  ],
  "voice": {
