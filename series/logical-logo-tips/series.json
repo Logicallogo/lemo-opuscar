@@ -2,7 +2,7 @@
  "series": "Logo Design Tips",
  "account": "@logical_logo_",
  "episodes_total": 10,
- "next_episode": 9,
+ "next_episode": 10,
  "episodes": [
   {
    "episode": 1,
@@ -51,6 +51,12 @@
    "episode": 8,
    "title": "Your font speaks first: 3 brand moods (Hinglish)",
    "film": "two-fonts-ep08-hinglish",
+   "date": "2026-12-04"
+  },
+  {
+   "episode": 9,
+   "title": "Colour psychology: what your logo colour says (Hinglish)",
+   "film": "font-colour-ep09-hinglish",
    "date": "2026-12-04"
   }
  ],
