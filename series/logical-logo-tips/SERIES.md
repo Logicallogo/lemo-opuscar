@@ -59,6 +59,16 @@ Hinglish versions: **off-white page like episode 03** (no dark mode) and **cover
 **No flicker rules (all episodes):** never slide a duplicate out of an object (pop the copy in at its own place); periodic effects fade in and out (no alpha reset at full strength); notes fade out, never vanish in one frame; no constant slow camera drift (thin lines and small text shimmer) — keep camera moves deliberate and eased.
 Split by first-word anchors in a multilingual Whisper (`small`, language `hi`) transcript; time captions one-to-one from per-line Whisper words. Check the final mix per line **without** an `initial_prompt` (a prompt makes Whisper echo the script).
 
+### Dark background from now on (owner, after episode 10)
+Instagram draws its overlays (view count, username, caption, buttons) in **white**, so on the off-white page they were hard to read. From now on every Reel uses a **dark ground: Ink #151515** (cobalt #365CF5 accent, off-white #F5F4F0 text), and the watermark/label switch to paper colour (`brandLayer(ctx, W, { theme: 'dark' })`). Keep the bottom 25% and the right edge free of important content (Instagram UI). Covers follow the same dark ground.
+
+### Strong hook in 0–3 s, and every reel looks different (owner)
+Every Reel opens with a hook that is **spoken and shown on screen together within the first 3 seconds**, with motion in frame 1. The owner's two model hooks and their crux:
+- *"In 5 tips ke bina aap YouTuber nahi ban sakte."* → **Necessity hook:** "Without these N things, you can't get [the result you want]." Talks to *aap*, names the exact goal, adds a number, and makes skipping feel risky.
+- *"Kya aap sirf 30 days mein 100k followers karna chahte hai?"* → **Desire question:** "Do you want [specific result] in [short time]?" Mirrors the viewer's own wish back to them, with a number and a timeframe, so the honest answer is "haan".
+Crux for every hook: (1) speak to the viewer (*aap*), (2) name a concrete outcome they want or a loss they fear, (3) put a number or a time in it, (4) open a gap only the video closes, (5) under ~10 words / 3 s. Rotate formulas (necessity, desire question, mistake warning, before/after, myth-buster, challenge) so no two consecutive reels use the same one.
+Every Reel also changes its **format, layout, motion and music** from the previous one (series rule above), so the feed never looks repetitive.
+
 ### Originality first (owner's standing order, after the Nike-story overlap)
 Every topic, hook and script must be original: never the widely posted version of a story or list (Nike's $35 swoosh, FedEx/Amazon arrows, generic colour/font/shape psychology lists, template hooks). Search existing reels and articles before proposing; if the same angle exists, change the angle and examples. Prefer the owner's client experiences, Indian context, lesser-known sourced facts and original fictional brands. Each script proposal carries a "What's original here" note. Full rule: `CLAUDE.md` → Originality rule.
 

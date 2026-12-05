@@ -13,3 +13,7 @@ The owner found another (older) account posting the same script Claude had sugge
 3. **Make it ownable:** the owner's own client experiences, Indian context (businesses, situations, Hinglish), lesser-known facts with sources, original fictional brands and demos built in code, practical exercises the viewer can do.
 4. **Write every script from scratch** in the owner's voice; never reuse a phrasing or hook that circulates online ("This logo cost $35", "Let's play a game", "Nobody tells you…") word for word.
 5. **Every script proposal includes a short "What's original here" note** (the angle, the examples, and what the common version says that this one doesn't). If no original angle exists, say so and suggest another topic.
+
+### Look and hook (owner's standing order)
+- **Dark background** (Ink #151515) for every Reel and cover from now on: Instagram's view count and captions are white and disappeared on the off-white page. Details in `SERIES.md`.
+- **Strong hook in the first 3 seconds**, spoken and on screen together, built on the crux in `SERIES.md` (talk to *aap*, concrete outcome or fear, a number or time, an open gap, under 3 s). Rotate hook formulas and change format/layout/motion/music every reel so content never looks the same.
