@@ -59,6 +59,9 @@ Hinglish versions: **off-white page like episode 03** (no dark mode) and **cover
 **No flicker rules (all episodes):** never slide a duplicate out of an object (pop the copy in at its own place); periodic effects fade in and out (no alpha reset at full strength); notes fade out, never vanish in one frame; no constant slow camera drift (thin lines and small text shimmer) — keep camera moves deliberate and eased.
 Split by first-word anchors in a multilingual Whisper (`small`, language `hi`) transcript; time captions one-to-one from per-line Whisper words. Check the final mix per line **without** an `initial_prompt` (a prompt makes Whisper echo the script).
 
+### Originality first (owner's standing order, after the Nike-story overlap)
+Every topic, hook and script must be original: never the widely posted version of a story or list (Nike's $35 swoosh, FedEx/Amazon arrows, generic colour/font/shape psychology lists, template hooks). Search existing reels and articles before proposing; if the same angle exists, change the angle and examples. Prefer the owner's client experiences, Indian context, lesser-known sourced facts and original fictional brands. Each script proposal carries a "What's original here" note. Full rule: `CLAUDE.md` → Originality rule.
+
 ### Reel scripts use the instagram-agent skills (owner, from episode 06)
 Write every new Reel script with `/ig-reel` (3 hooks from `hooks.json` scored by `hookscore.py`, timed with `beats.py`, then `/ig-human`'s `humanize.py` + `detect.py`). Voice profile: [`voice.md`](voice.md) (copy it to `~/.claude/instagram/voice.md` in a new session). The scorers are English-tuned: pick the hook on its English wording, then write natural Hinglish; the VOICE check cannot read Hinglish contractions, so don't game it.
 

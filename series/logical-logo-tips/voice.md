@@ -10,3 +10,6 @@ Built from the 5 approved episode scripts and the owner's feedback (no own reels
 - Never: greetings, "in this video", hype words, real brand logos or anything that resembles one, invented stats or client results.
 - Outro (Hinglish): "Ise save karo, aur aise aur logo tips ke liye logical logo ko follow karo." or a shortened follow line when the episode already asked to save.
 - Ending: loop back to the opening frame; echo a word from the hook.
+
+## Originality (owner's standing order)
+Never post the widely circulated version of a topic or story (e.g. Nike's "$35 logo"). Search what already exists first; pick an angle, examples and hook nobody in the niche is using; add the owner's own experience or Indian context. Every script comes with a "What's original here" note.
