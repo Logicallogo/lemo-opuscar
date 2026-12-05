@@ -60,7 +60,7 @@ Hinglish versions: **off-white page like episode 03** (no dark mode) and **cover
 Split by first-word anchors in a multilingual Whisper (`small`, language `hi`) transcript; time captions one-to-one from per-line Whisper words. Check the final mix per line **without** an `initial_prompt` (a prompt makes Whisper echo the script).
 
 ### Dark background from now on (owner, after episode 10)
-Instagram draws its overlays (view count, username, caption, buttons) in **white**, so on the off-white page they were hard to read. From now on every Reel uses a **dark ground: Ink #151515** (cobalt #365CF5 accent, off-white #F5F4F0 text), and the watermark/label switch to paper colour (`brandLayer(ctx, W, { theme: 'dark' })`). Keep the bottom 25% and the right edge free of important content (Instagram UI). Covers follow the same dark ground.
+Instagram draws its overlays (view count, username, caption, buttons) in **white**, so on the off-white page they were hard to read. From now on every Reel uses a **dark ground: Ink #151515** (cobalt #365CF5 accent, off-white #F5F4F0 text), and the watermark/label switch to paper colour (`brandLayer(ctx, W, { theme: 'dark' })`). Keep the bottom 25% and the right edge free of important content (Instagram UI). **Covers / thumbnails stay off-white (#F5F4F0) like episodes 01–10** (owner, after the Fernhill cover): ink text, cobalt accent, normal watermark.
 
 ### Strong hook in 0–3 s, and every reel looks different (owner)
 Every Reel opens with a hook that is **spoken and shown on screen together within the first 3 seconds**, with motion in frame 1. The owner's two model hooks and their crux:
