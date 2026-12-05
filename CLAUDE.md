@@ -16,4 +16,4 @@ The owner found another (older) account posting the same script Claude had sugge
 
 ### Look and hook (owner's standing order)
 - **Dark background** (Ink #151515) for every Reel and cover from now on: Instagram's view count and captions are white and disappeared on the off-white page. Details in `SERIES.md`.
-- **Strong hook in the first 3 seconds**, spoken and on screen together, built on the crux in `SERIES.md` (talk to *aap*, concrete outcome or fear, a number or time, an open gap, under 3 s). Rotate hook formulas and change format/layout/motion/music every reel so content never looks the same.
+- **Strong hook in the first 3 seconds**, spoken and on screen together. Follow the *meaning* of the owner's examples, never their wording: speak to the viewer (*aap*), touch a want or a fear, open a gap only the video closes. Numbers, time limits and word counts are optional, not rules. Rotate hook styles and change format/layout/motion/music every reel so content never looks the same. Details in `SERIES.md`.
