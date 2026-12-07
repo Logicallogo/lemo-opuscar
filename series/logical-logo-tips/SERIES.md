@@ -54,6 +54,7 @@ On a dark episode (04 only) the watermark text and episode label switch to paper
 
 ### Hinglish versions (owner's Option B)
 Voice in Hinglish (owner records the Devanagari+English script on ElevenLabs); on-screen captions are the same words in Roman letters, word-synced; design terms stay English.
+**English-heavy Hinglish (owner, after Ep 10):** keep most content words in English (trust, premium, colour, font, customer, business, feel, style) and use Hindi only for the glue (hai, ko, se, kya, aap, karo). Never swap a common English word for a heavier Hindi one ("trust", not "bharosa").
 Hinglish outro line (all Hinglish versions): *Ise save karo, aur aise aur logo tips ke liye logical logo ko follow karo.* — write each line as natural Hinglish, never a word-for-word translation of the English script. Because "save" is spoken first, the handle leads the outro card.
 Hinglish versions: **off-white page like episode 03** (no dark mode) and **covers stay in English** (owner, ep 04 Hinglish review).
 **No flicker rules (all episodes):** never slide a duplicate out of an object (pop the copy in at its own place); periodic effects fade in and out (no alpha reset at full strength); notes fade out, never vanish in one frame; no constant slow camera drift (thin lines and small text shimmer) — keep camera moves deliberate and eased.

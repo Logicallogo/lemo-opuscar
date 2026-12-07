@@ -13,3 +13,6 @@ Built from the 5 approved episode scripts and the owner's feedback (no own reels
 
 ## Originality (owner's standing order)
 Never post the widely circulated version of a topic or story (e.g. Nike's "$35 logo"). Search what already exists first; pick an angle, examples and hook nobody in the niche is using; add the owner's own experience or Indian context. Every script comes with a "What's original here" note.
+
+## Hinglish style (owner)
+English-heavy Hinglish: content words in English (trust, premium, font, colour, customer), Hindi only as glue. "Trust", not "bharosa".
