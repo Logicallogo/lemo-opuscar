@@ -15,5 +15,5 @@ The owner found another (older) account posting the same script Claude had sugge
 5. **Every script proposal includes a short "What's original here" note** (the angle, the examples, and what the common version says that this one doesn't). If no original angle exists, say so and suggest another topic.
 
 ### Look and hook (owner's standing order)
-- **Dark background** (Ink #151515) inside every Reel from now on: Instagram's view count and captions are white and disappeared on the off-white page. **Thumbnails/covers stay off-white (#F5F4F0) like episodes 01–10.** Details in `SERIES.md`.
+- **Reel palette (owner's standing order, Dec 2026): blue ground #0259DD, blush #FFE1D7 text/cards, coral #FF6648 accent, sky #84AFFB for secondary shapes** inside every Reel (replaces the old dark Ink ground). Instagram's white overlays stay readable on the blue. **Thumbnails/covers stay off-white (#F5F4F0)**, using the same palette for accents. Details in `SERIES.md`.
 - **Strong hook in the first 3 seconds**, spoken and on screen together. Follow the *meaning* of the owner's examples, never their wording: speak to the viewer (*aap*), touch a want or a fear, open a gap only the video closes. Numbers, time limits and word counts are optional, not rules. Rotate hook styles and change format/layout/motion/music every reel so content never looks the same. Details in `SERIES.md`.
