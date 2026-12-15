@@ -25,6 +25,14 @@ Machine-readable copy: [`series.json`](series.json). Episode 01 source: `films/l
 
 Licence: the owner is responsible for their ElevenLabs plan covering commercial use.
 
+## House style (owner's standing order, 15 Dec 2026 — until the owner says otherwise)
+
+Reference reel: "Logo badalna chahiye ya nahi? Refresh vs rebrand" (`films/logo-rebrands/`, local; GSAP 3.13 + DOM, `index.html`, `mix.py`). The owner liked its overall look and sound; make every new Reel in this style.
+- **Look:** off-white #F5F4F0 base, two soft blurred colour pools that re-tint per scene (brand colours), fine animated grain (~20 %, multiply), giant faint background word per section (~6 % ink), tilted white cards with deep soft shadows for real objects (logos, phone, chat, order form), brand-colour gradient floods, tag pills (REFRESH / REBRAND / TWIST), Montserrat ExtraBold titles 78–96 px with a cobalt second line, Inter labels. Watermark + bottom fade as always.
+- **Motion:** one paused GSAP timeline, `render(t)` = `seek(t)`; expo.out entrances, back.out pops on spoken key words, 3D card flips, number counters, typed words, DrawSVG lines, toggle switches, cursor that moves and taps, freeze + shake on the hook's stop word.
+- **Sound:** recorded-instrument groove (~104 BPM: live kit, fingered bass, piano chords, cello spiccato) ducked ~55 % under the voice, music cut for ~0.5 s on the hook's stop word; one soft SFX per visible action (click, card slide, pop, counter, type, flip, switch, message, impact, reversed-cymbal whoosh only on scene changes), never on a spoken word. `sfx/<name>.wav` from the Sonniss GDC pack may replace the stand-ins.
+- **Content:** real brand logos (official files, small trademark note), no fictional logos. Voice sped 1.05× if needed. Keep the topic, story and layout new every reel.
+
 ## Identity fixed, every episode different (owner's rule, from episode 04)
 
 **Never changes:** palette (paper #F5F4F0 / ink #151515 / cobalt #365CF5), the three fonts, the watermark, the `LOGO DESIGN TIPS · NN/10` label,
