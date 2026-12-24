@@ -1,0 +1,19 @@
+# Canva templates (@logical_logo_ freebies)
+
+Kept for later use. Owner's Canva account. Set sharing in Canva: Share → Template link
+(each person gets their own copy) or Share → Collaboration link → Anyone with the link → Can edit.
+
+| Template | Canva design id | Edit link | Status |
+|---|---|---|---|
+| moova. Brand Guidelines (13 pages, 1920×1080) | DAHeoQL7eOs | https://www.canva.com/d/Q_GQb1uD2CE548f | Final (24 Dec 2026) |
+| Brand Board Template | DAHejD__h4o | https://canva.link/gutu6l8od8f5mif | Done |
+| Photo Shoot Board Template | DAHejY2ymWE | https://www.canva.com/d/hmRw7ILvA0EeFlO | Done |
+
+## moova. Brand Guidelines: spec
+- Fictional brand "moova." (creative studio, brand identity + motion). Owner's own editable "m." logo, same on every page, no gradient.
+- Font: Nunito only (Bold + Regular; Canva has no Black weight here).
+- Colours: Blue #1519F5 (60%), Cream #FFF9E8 (30%), Orange #FF914D (accent, 5%; replaced lavender on owner's request), Navy #00045C (text).
+- Pages: 1 Cover (big faded logo behind title) · 2 Contents · 3 Who/What/Why · 4 Brand overview · 5 Primary logo · 6 Construction · 7 Colour versions · 8 Monochrome & small use · 9 Clear space & don'ts · 10 Palette (HEX/RGB/CMYK) · 11 Typography · 12 Social media · 13 Contact.
+- Every logo is a drag-and-drop frame; colours are editable shapes with codes in fixed text spots.
+- Credit: "Template by @logical_logo_" on cover and contact page.
+- Owner feedback: cover must not look empty; the arch/dot shapes were rejected, a big low-opacity original logo was approved.
