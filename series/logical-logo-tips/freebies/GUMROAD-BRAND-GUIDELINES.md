@@ -4,20 +4,24 @@ Store: https://madebykush.gumroad.com (account exists; no public products yet).
 Specs checked on Gumroad's help pages, 24 Dec 2026: covers 1280×720 PNG/JPG, up to 15, under 50 MB.
 Thumbnail is separate, at least 600×600. File names must not contain `# $ _ + & ; : %`.
 
-## Files to upload
-| Field | File |
+## Files to upload (folder "upload" in the zip)
+| Gumroad field | File |
 |---|---|
-| Cover (in this order) | cover-1.png, cover-2.png, cover-3.png, cover-4.png, cover-5.png |
-| Thumbnail | thumbnail.png (1200×1200) |
+| Cover 1 | 1-Covers/Brand-Guidelines-Cover-1-Hero.png |
+| Cover 2 | 1-Covers/Brand-Guidelines-Cover-2-Whats-Inside.png |
+| Cover 3 | 1-Covers/Brand-Guidelines-Cover-3-Logo-Drag-and-Drop.png |
+| Cover 4 | 1-Covers/Brand-Guidelines-Cover-4-Colours-and-Fonts.png |
+| Cover 5 | 1-Covers/Brand-Guidelines-Cover-5-Bonus-PDF-Guide.png |
+| Thumbnail | 2-Thumbnail/Brand-Guidelines-Thumbnail.png |
+| Content: file | 3-Product-File/Brand-Guidelines-Template-How-to-Use-Guide.pdf |
 | Content: link | Canva Template link: https://canva.link/86ncqojeg3q4v3t |
-| Content: file | How-to-use-Brand-Guidelines-Template.pdf |
 
 ## Step by step (Gumroad dashboard)
 1. Products → **New product** → **Digital product**.
 2. Name: `Brand Guidelines Template for Canva`.
 3. Price: `0+` (free, with an optional tip). Use `0` for strictly free.
 4. Click **Next: Customize**.
-5. Cover → upload cover-1 … cover-5. Thumbnail → upload thumbnail.png.
+5. Cover → "Upload images or videos" → add Cover 1 to 5 in order. Thumbnail → upload Brand-Guidelines-Thumbnail.png.
 6. URL: `brand-guidelines-template`.
 7. Paste the description, summary and additional details below.
 8. Content tab → paste the content text below (the Template link is already in it), attach the PDF.
