@@ -87,7 +87,7 @@ brand guidelines, brand guide template, canva template, style guide, logo guidel
 Suggested: `Free and premium design templates: brand guidelines, brand boards and icon packs.`
 
 ## Before publishing
-- Do **not** put https://canva.link/774p2jup8po09bp in the listing. It opens your original file in edit mode, so anyone could change it.
+- Use only the Template link above. Never use the private edit link of the original design.
 - Template link https://canva.link/86ncqojeg3q4v3t checked 24 Dec 2026: signed out, it opens "A template created by logical8logo was shared with you" with a View template button.
 - After the Pro trial ends, open the link once in a private/incognito window to check it still works.
 - Optional: your Canva display name shows as "logical8logo" on the template page. Change it in Canva → Settings → Your account if you want it to say logical_logo_.
