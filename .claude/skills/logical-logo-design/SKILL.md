@@ -69,3 +69,6 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 7. Safe areas: Instagram 4:5 grid crop (y ≈ 285-1635 on 1080×1920) holds all key text; bottom fade; watermark on Reels.
 8. Video: no whoosh/riser/music on Reels; distinct soft SFX per action; ≈ -14 LUFS.
 9. Look at the actual rendered frame at full size and at phone size before sending.
+
+## References
+- `references/logo-design-principles.md`: logo types, the ten rules, development, identity systems and what a standards manual contains (from *Logo Design Workbook*, Adams & Morioka). Read it for any logo, demo brand or brand-guide work, and for logo-design content.
