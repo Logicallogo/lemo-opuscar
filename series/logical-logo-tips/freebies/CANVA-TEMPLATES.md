@@ -26,8 +26,10 @@ Kept for later use. Owner's Canva account. Set sharing in Canva: Share → Templ
 - Owner chose to keep it **without** the template link inside (24 Dec 2026).
 - Every page has the colour Instagram icon + @logical_logo_ bottom-left, clickable (icon and text) to https://www.instagram.com/logical_logo_/.
 
-## Sharing without Canva Pro (24 Dec 2026)
+## Sharing without Canva Pro (24 Dec 2026) — REJECTED by owner
 - Canva Template links need a paid plan (Canva help: share-template-link). Owner is on the free plan.
 - Solution: export the design as .pptx (Canva → Share → Download → PPTX) and give that file. Each person drags it onto their Canva home page and gets their own editable copy (Canva help: powerpoint-import). Text, Nunito, logo images and the Instagram link survive the export (checked by unpacking the file and rendering it).
 - The edit link canva.link/774p2jup8po09bp stays private: it opens the master file in edit mode.
 - Re-export the .pptx whenever the master design changes.
+- Owner decision: Canva Template link only, no .pptx and no shared copy. Template link needs Canva Pro (or the free Pro trial), created by the owner from DAHeoQL7eOs.
+- An unused duplicate exists in the owner's Canva: DAHepcDATCk ("moova. Brand Guidelines Template", created 24 Dec 2026) — safe to delete.

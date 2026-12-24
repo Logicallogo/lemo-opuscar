@@ -9,8 +9,8 @@ Thumbnail is separate, at least 600×600. File names must not contain `# $ _ + &
 |---|---|
 | Cover (in this order) | cover-1.png, cover-2.png, cover-3.png, cover-4.png, cover-5.png |
 | Thumbnail | thumbnail.png (1200×1200) |
-| Content: file 1 | Brand-Guidelines-Template.pptx (the template: each person imports their own copy into Canva) |
-| Content: file 2 | How-to-use-Brand-Guidelines-Template.pdf |
+| Content: link | your Canva **Template link** (needs Canva Pro or the Pro trial: Share → Template link) |
+| Content: file | How-to-use-Brand-Guidelines-Template.pdf |
 
 ## Step by step (Gumroad dashboard)
 1. Products → **New product** → **Digital product**.
@@ -20,7 +20,7 @@ Thumbnail is separate, at least 600×600. File names must not contain `# $ _ + &
 5. Cover → upload cover-1 … cover-5. Thumbnail → upload thumbnail.png.
 6. URL: `brand-guidelines-template`.
 7. Paste the description, summary and additional details below.
-8. Content tab → paste the content text below, attach the .pptx and the PDF.
+8. Content tab → paste the content text below with your Template link, attach the PDF.
 9. Save, then **Publish**. Open the product page once while logged out to check it.
 
 ## Name
@@ -36,8 +36,7 @@ Brand Guidelines Template for Canva
 | Size | 1920 × 1080 (16:9) |
 | Works in | Canva (free plan) |
 | Font | Nunito (free in Canva) |
-| Files | .pptx template + 11-page PDF guide |
-| Also opens in | PowerPoint, Keynote, Google Slides |
+| Bonus | 11-page PDF guide |
 
 ## Description
 Give your brand one place for all its rules.
@@ -60,7 +59,7 @@ This free Canva template gives you a complete brand guide in 13 pages. Every log
 
 **How to use it**
 1. Get it for free.
-2. Download the .pptx file and drag it onto your Canva home page. It becomes your own editable design.
+2. Open the Canva link in your library and click "Use template for new design".
 3. Follow the PDF guide.
 
 Template by @logical_logo_ on Instagram: https://www.instagram.com/logical_logo_/
@@ -68,11 +67,9 @@ Template by @logical_logo_ on Instagram: https://www.instagram.com/logical_logo_
 ## Content tab text
 Thanks for downloading!
 
-1. Download Brand-Guidelines-Template.pptx below.
-2. On canva.com (desktop browser), drag the file onto your Canva home page. Canva turns it into your own editable design. Works on the free plan.
-3. Open the PDF guide and follow the 6 steps.
-
-Prefer PowerPoint, Keynote or Google Slides? The .pptx opens there too. Install the free Nunito font from Google Fonts first.
+1. Open the template: [paste your Canva Template link here]
+   Click "Use template for new design". Canva saves your own copy. A free Canva account works.
+2. Open the PDF guide below and follow the 6 steps.
 
 Share your finished guide and tag @logical_logo_ on Instagram.
 
@@ -86,6 +83,7 @@ brand guidelines, brand guide template, canva template, style guide, logo guidel
 Suggested: `Free and premium design templates: brand guidelines, brand boards and icon packs.`
 
 ## Before publishing
-- Do **not** put https://canva.link/774p2jup8po09bp in the listing. It opens your original file in edit mode, so anyone could change it. Canva Template links need a paid plan, so the free route is the .pptx file: every person imports their own copy and your original stays private.
-- Test once yourself: download the .pptx from the published product and drag it onto your Canva home page.
+- Do **not** put https://canva.link/774p2jup8po09bp in the listing. It opens your original file in edit mode, so anyone could change it.
+- Template links need Canva Pro. Start the free Pro trial, open the original design (https://www.canva.com/d/Q_GQb1uD2CE548f), Share → Template link, copy it. Cancel before the trial ends if you don't want to pay.
+- Test the Template link in a private/incognito window before publishing.
 - Check every cover is in the right order, and the thumbnail is set.
