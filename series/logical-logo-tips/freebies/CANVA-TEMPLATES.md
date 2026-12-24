@@ -7,7 +7,9 @@ Kept for later use. Owner's Canva account. Set sharing in Canva: Share → Templ
 |---|---|---|---|
 | moova. Brand Guidelines (13 pages, 1920×1080) | DAHeoQL7eOs | https://www.canva.com/d/Q_GQb1uD2CE548f | Final (24 Dec 2026) |
 
-**Public share link (owner, 24 Dec 2026): https://canva.link/774p2jup8po09bp** — opens the original design in edit mode (collaboration link, not a Template link), so anyone with it edits the master file.
+**Template link (public, give this out): https://canva.link/86ncqojeg3q4v3t** — created on the Canva Pro trial, 24 Dec 2026; checked signed-out (shows "View template"). Re-test after the trial ends.
+
+**Edit link (keep private): https://canva.link/774p2jup8po09bp** — opens the original design in edit mode (collaboration link, not a Template link), so anyone with it edits the master file.
 | Brand Board Template | DAHejD__h4o | https://canva.link/gutu6l8od8f5mif | Done |
 | Photo Shoot Board Template | DAHejY2ymWE | https://www.canva.com/d/hmRw7ILvA0EeFlO | Done |
 

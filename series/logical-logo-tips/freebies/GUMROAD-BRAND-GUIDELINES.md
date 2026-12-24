@@ -9,7 +9,7 @@ Thumbnail is separate, at least 600×600. File names must not contain `# $ _ + &
 |---|---|
 | Cover (in this order) | cover-1.png, cover-2.png, cover-3.png, cover-4.png, cover-5.png |
 | Thumbnail | thumbnail.png (1200×1200) |
-| Content: link | your Canva **Template link** (needs Canva Pro or the Pro trial: Share → Template link) |
+| Content: link | Canva Template link: https://canva.link/86ncqojeg3q4v3t |
 | Content: file | How-to-use-Brand-Guidelines-Template.pdf |
 
 ## Step by step (Gumroad dashboard)
@@ -20,7 +20,7 @@ Thumbnail is separate, at least 600×600. File names must not contain `# $ _ + &
 5. Cover → upload cover-1 … cover-5. Thumbnail → upload thumbnail.png.
 6. URL: `brand-guidelines-template`.
 7. Paste the description, summary and additional details below.
-8. Content tab → paste the content text below with your Template link, attach the PDF.
+8. Content tab → paste the content text below (the Template link is already in it), attach the PDF.
 9. Save, then **Publish**. Open the product page once while logged out to check it.
 
 ## Name
@@ -67,7 +67,7 @@ Template by @logical_logo_ on Instagram: https://www.instagram.com/logical_logo_
 ## Content tab text
 Thanks for downloading!
 
-1. Open the template: [paste your Canva Template link here]
+1. Open the template: https://canva.link/86ncqojeg3q4v3t
    Click "Use template for new design". Canva saves your own copy. A free Canva account works.
 2. Open the PDF guide below and follow the 6 steps.
 
@@ -84,6 +84,7 @@ Suggested: `Free and premium design templates: brand guidelines, brand boards an
 
 ## Before publishing
 - Do **not** put https://canva.link/774p2jup8po09bp in the listing. It opens your original file in edit mode, so anyone could change it.
-- Template links need Canva Pro. Start the free Pro trial, open the original design (https://www.canva.com/d/Q_GQb1uD2CE548f), Share → Template link, copy it. Cancel before the trial ends if you don't want to pay.
-- Test the Template link in a private/incognito window before publishing.
+- Template link https://canva.link/86ncqojeg3q4v3t checked 24 Dec 2026: signed out, it opens "A template created by logical8logo was shared with you" with a View template button.
+- After the Pro trial ends, open the link once in a private/incognito window to check it still works.
+- Optional: your Canva display name shows as "logical8logo" on the template page. Change it in Canva → Settings → Your account if you want it to say logical_logo_.
 - Check every cover is in the right order, and the thumbnail is set.
