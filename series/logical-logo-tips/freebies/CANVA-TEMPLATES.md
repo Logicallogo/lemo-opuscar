@@ -17,3 +17,8 @@ Kept for later use. Owner's Canva account. Set sharing in Canva: Share → Templ
 - Every logo is a drag-and-drop frame; colours are editable shapes with codes in fixed text spots.
 - Credit: "Template by @logical_logo_" on cover and contact page.
 - Owner feedback: cover must not look empty; the arch/dot shapes were rejected, a big low-opacity original logo was approved.
+
+## How-to-use guide (PDF)
+- `films/brand-guide-template/How-to-use-Brand-Guidelines-Template.pdf` (local, not in git): 11 pages, 1920×1080, Montserrat, off-white/ink/cobalt.
+- Source: `films/brand-guide-template/howto/guide.html` + `render.cjs` (Playwright); page images exported from Canva design DAHeoQL7eOs.
+- Owner chose to keep it **without** the template link inside (24 Dec 2026).
