@@ -17,6 +17,7 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 
 ## 2. Words
 - English only unless the owner asks for Hinglish/Hindi for that piece.
+- When Hinglish is asked for: premium, polite register ("kijiye", "aapki"), confident and calm, like a senior designer. Never casual or salesy ("bas", "chahiye?", "pure 13 pages", "khud fit ho jaata hai"). Owner, 24 Dec 2026.
 - Hooks create curiosity and must be logically true for every case (e.g. "Start **showing** brands", not "sending" - some jobs are logo-only).
 - Do not use the word "client" in hooks. No template phrasing ("Nobody tells you…", "Let's play a game").
 - Never strike through text (no strike lines).
