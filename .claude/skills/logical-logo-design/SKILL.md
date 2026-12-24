@@ -49,7 +49,7 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 - Final mix ≈ -14 LUFS, true peak ≤ -1 dB.
 
 ## 7. Captions and SEO
-- Short and simple. One ask (usually "Save this…"). No DM or comment-keyword asks.
+- Short and simple. One ask (usually "Save this…"). No DM or comment-keyword asks, except on freebie posts: there the one ask is "Comment TEMP" (owner, 24 Dec 2026). The auto-DM (Zorcha, follow check, Gumroad link) is set up per `series/logical-logo-tips/freebies/AUTO-DM-TEMP-SETUP.md`.
 - Real search phrases written into normal sentences (check them with search suggestions); exactly 3 relevant hashtags at the end. No #viral/#fyp-type tags, no spam trend tags (#pov).
 - No links in captions.
 
