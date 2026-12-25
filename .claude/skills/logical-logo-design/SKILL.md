@@ -18,7 +18,7 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 ## 2. Words
 - Templates and freebies are for **designers** (people who sell design and deliver to brands). Write scripts, hooks and listings to the designer, not to brand owners (owner, 24 Dec 2026).
 - English only unless the owner asks for Hinglish/Hindi for that piece.
-- When Hinglish is asked for: premium, polite register ("kijiye", "aapki"), confident and calm, like a senior designer. Never casual or salesy ("bas", "chahiye?", "pure 13 pages", "khud fit ho jaata hai"). Owner, 24 Dec 2026.
+- When Hinglish is asked for: premium, polite register ("kijiye", "aapki"), confident and calm, like a senior designer. Never casual or salesy ("bas", "chahiye?", "pure 13 pages", "khud fit ho jaata hai"). Owner, 24 Dec 2026. Keep it English-heavy: common English words (define, difference, consistently, memorable, people, part) with Hindi only as glue; avoid heavy Hindi words (tay, soch, pehchaan, fark). Owner, 25 Dec 2026.
 - Hooks create curiosity and must be logically true for every case (e.g. "Start **showing** brands", not "sending" - some jobs are logo-only).
 - Do not use the word "client" in hooks. No template phrasing ("Nobody tells you…", "Let's play a game").
 - Never strike through text (no strike lines).
