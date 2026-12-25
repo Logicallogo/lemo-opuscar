@@ -73,4 +73,5 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 9. Look at the actual rendered frame at full size and at phone size before sending.
 
 ## References
+- `references/freebies-offers-pricing-launch.md`: how we plan freebies (lead magnets) for designers, the comment → follow → DM → Gumroad gate, offer design for paid packs, template pricing, and launch checklists. Read it for any freebie, Gumroad product, paid pack or launch.
 - `references/logo-design-principles.md`: logo types, the ten rules, development, identity systems and what a standards manual contains (from *Logo Design Workbook*, Adams & Morioka). Read it for any logo, demo brand or brand-guide work, and for logo-design content.
