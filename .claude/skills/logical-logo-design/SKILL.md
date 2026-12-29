@@ -62,6 +62,7 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 - No links in captions.
 
 ## 8. Process
+- Send ONE preview file per round. Make extra versions (Instagram/WhatsApp exports, variants) only after the owner approves the final and asks for them (owner, 29 Dec 2026).
 - Send a preview first; render the final only after approval.
 - Verify facts visually before claiming them (screenshots, real numbers). Never state something unverified.
 - Free tools and assets only; no copyright risk.
