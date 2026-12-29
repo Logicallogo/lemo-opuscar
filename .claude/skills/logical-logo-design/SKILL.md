@@ -22,6 +22,11 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 - Hooks create curiosity and must be logically true for every case (e.g. "Start **showing** brands", not "sending" - some jobs are logo-only).
 - Do not use the word "client" in hooks. No template phrasing ("Nobody tells you…", "Let's play a game").
 - Never strike through text (no strike lines).
+- **CBC script structure** (owner, 29 Dec 2026), one of the rotating structures, not every reel:
+  1. **Claim:** open on the viewer's biggest want, then say one mistake will keep them from it. The mistake must be real and true for most viewers.
+  2. **Belief:** name a belief they have trusted for years and show, with a sourced fact, why it fails.
+  3. **Mirror:** someone in exactly their situation (same problem, same limited resources) who still got the result. Use only a real case: the owner's own experience or a sourced public one. Never invent a person, a result or a number.
+  Then the fix, then one ask. "Hurt the ego" stays polite and premium: challenge the belief, never mock the viewer.
 
 ## 3. Typography (standing order)
 - One font family by default (Montserrat on this channel). Never mix typefaces unless the owner asks; at most 2-3 fonts, only when needed.
