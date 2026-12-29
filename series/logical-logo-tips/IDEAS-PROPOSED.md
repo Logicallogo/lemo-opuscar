@@ -20,3 +20,4 @@ Check this list before suggesting any Reel, carousel or post. Add every new idea
 - Brief questions; designing what you like vs what the brand needs; first paying brands
 - Trademark search on IP India before designing; 5-person 3-second recall test; 30 thumbnails in 20 minutes
 - News-led carousels (29 Dec 2026): Godrej Industries "GI" logo vs Guerrilla resemblance; Thums Up's first refresh in 20+ years (spot the difference); Sanremo 2027 anti-AI handwritten logo; (also seen: Oreo leaked logo, Vi 3D sphere, Campus Activewear, X bird lawsuit)
+- Curiosity carousels (29 Dec 2026): "If Indian cities had logos" (comment your city); what designers really charge (Fast Company/AIGA survey of ~1,300 designers); guess the Indian brand from one cropped piece; same logo 10 min vs 10 hours (owner's own process)
