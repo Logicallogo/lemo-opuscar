@@ -1,0 +1,21 @@
+# Ideas already proposed (do not propose again unless the owner asks)
+
+Check this list before suggesting any Reel, carousel or post. Add every new idea you propose.
+
+## Posted / made
+- Episodes 01–10 (see series.json): 16 px test, letter spacing, optical corrections, fatter on black, hidden grid, feedback decoder, restraint, font moods, colour psychology, shape psychology
+- Logo is not a brand (brand guidelines template launch Reel)
+- Portfolio flash Reel (photo + 5 logos, "Bharam Aur Karam")
+
+## Proposed, not made (Dec 2026)
+- Shop board / flex / stamp / WhatsApp DP test; photocopy test; Hindi (Devanagari) version of a logo
+- Logo handover files (SVG/PDF/PNG/CMYK, "stop sending PNG"); one logo, four sizes (responsive)
+- ₹500 vs ₹50,000 / ₹5,000 vs ₹25,000 pricing; quoting a logo in India; value vs hourly; packages; "your rate isn't low, your offer is"
+- Fixing / pricing AI logos; "AI logo searches dropped 80%"; AI fear (5 things AI skips)
+- Portfolio case study vs logo-only; logo presentation slide; how many concepts
+- Revisions / scope creep; free revisions habit
+- Copyright ownership after delivery (Copyright Act s.17–19); GST on advance; foreign payment / LUT
+- Font licences; colour blindness (1 in 12 men); embroidery test; Pinterest copying; RGB vs CMYK printer
+- Photo to logo (Indian shop); Indian mockups (kulhad, shutter, auto)
+- Brief questions; designing what you like vs what the brand needs; first paying brands
+- Trademark search on IP India before designing; 5-person 3-second recall test; 30 thumbnails in 20 minutes
