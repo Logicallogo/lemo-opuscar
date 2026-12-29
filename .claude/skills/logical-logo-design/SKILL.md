@@ -50,6 +50,7 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 
 ## 6. Sound (video)
 - Instagram Reels: sound effects only, no background music.
+  - One-time exception (owner, 29 Dec 2026): ONE reflective Reel may use "Bharam Aur Karam" by Amit Singh. Add it only through Instagram's own audio picker, never baked into the exported video (risk of mute). Export that Reel with voice + soft SFX only, and the owner sets the song low in Instagram's mixer. After that Reel, back to SFX only.
 - Never whoosh, swish or riser; nothing harsh or repetitive; no pencil/ASMR scratching.
 - One soft SFX per visible action, and distinct sounds per event type (e.g. one for "template appears", another for "template fills").
 - YouTube long videos: soft background music that is CC0 (no copyright strike, no credit needed).
