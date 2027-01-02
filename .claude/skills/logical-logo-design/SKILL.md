@@ -39,6 +39,7 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 ## 4. Look
 - Background off-white #F5F4F0, ink #151515, cobalt #365CF5 accents; other colours free per piece (brand colours).
 - House style (Reels): soft moving colour glows, fine grain, tilted white cards with deep soft shadows, smooth expo motion. Bottom ~13 % soft dark fade. Watermark from `series/logical-logo-tips/brand.js` (`brandLayer`) on @logical_logo_ Reels.
+- 3D must look real, never fake (owner, 1 Jan 2027): path-trace it in Blender Cycles (`uv pip install bpy`, Python 3.13) with real props, worn materials, window light and contact shadows; not flat browser 3D or clip-art shapes. Use 3D only where it helps the story. Preview frames first (owner, 2 Jan 2027).
 - Premium, clean, intentional. Never kiddish, never amateur.
 - Real brand logos only (official files); never a fictional logo shown as real. Using the owner's own logos is fine.
 
