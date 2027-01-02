@@ -48,6 +48,7 @@ When the owner gives new design feedback, add it here (and commit) so it never h
 - Each box holds exactly what its label says (pattern in Pattern, icon in Icon, mockup in Mockup). Nothing random.
 - If something is missing (pattern, icon, mockup), make it from the owner's own designs (their marks, colours, motifs), and say so.
 - Thumbnails: a catchy visual or 3D object people instantly associate with the title (e.g. "brands" → bag, box, cup printed with the word). Don't reuse the Reel's images on the thumbnail unless asked. Small image, big type when the owner asks for typography to lead.
+- Thumbnails must be bright, never dull (owner, 2 Jan 2027): give every object its own saturated colour (e.g. red box, yellow kettle, blue handle, teal table) on a clean off-white wall; no grey shadows or brown/olive scenes.
 - Keep device frames consistent (exact iPad Pro proportions when used); none in Shorts unless asked.
 
 ## 6. Sound (video)
